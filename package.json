@@ -1,0 +1,50 @@
+{
+  "name": "@unitary/mcp",
+  "version": "0.1.0",
+  "description": "MCP server for Unitary: lets AI agents browse the GPUs, prices and AI models on Unitary.",
+  "type": "module",
+  "bin": {
+    "unitary-mcp": "dist/index.js"
+  },
+  "exports": {
+    "./server": {
+      "types": "./dist/server.d.ts",
+      "default": "./dist/server.js"
+    },
+    "./api": {
+      "types": "./dist/api.d.ts",
+      "default": "./dist/api.js"
+    }
+  },
+  "files": [
+    "dist",
+    "src"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "start": "node src/index.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test test/*.test.ts",
+    "smoke": "node scripts/smoke.ts",
+    "smoke:http": "node scripts/smoke-http.ts",
+    "prepare": "npm run build"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^5.9.3"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": ["mcp", "model-context-protocol", "unitary", "gpu", "compute", "ai-agents"],
+  "homepage": "https://unitary.cloud/docs/mcp",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/team-unitary/unitary-mcp.git"
+  },
+  "license": "UNLICENSED"
+}
