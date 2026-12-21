@@ -1,0 +1,10 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "cloud.unitary/mcp",
+  "title": "Unitary",
+  "description": "Find GPUs to rent by the minute, live prices, rental quotes and AI models on Unitary.",
+  "version": "0.1.0",
+  "websiteUrl": "https://unitary.cloud/docs/mcp",
+  "repository": { "url": "https://github.com/team-unitary/unitary-mcp", "source": "github" },
+  "remotes": [{ "type": "streamable-http", "url": "https://unitary.cloud/mcp" }]
+}
