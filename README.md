@@ -1,5 +1,7 @@
 # Unitary MCP server
 
+[![Unitary on HEY Research Lab](https://heyresearch.xyz/api/badge/unitary)](https://heyresearch.xyz/project/unitary?utm_source=badge&utm_medium=readme)
+
 Connect Claude, Cursor or any [MCP](https://modelcontextprotocol.io) client to **Unitary**, and ask in plain words which GPUs are available, what they cost and which AI models you can call with credits.
 
 ```
